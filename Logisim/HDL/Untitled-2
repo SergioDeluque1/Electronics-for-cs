@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<project source="logisim" version="2.7.1">
+  <circuit name="main">
+    <comp lib="0" name="Pin">
+      <a name="facing" val="east"/>
+      <a name="label" val="Datos Entrada"/>
+      <a name="labelloc" val="east"/>
+      <a name="width" val="8"/>
+      <loc x="100" y="100"/>
+    </comp>
+    <comp lib="0" name="Pin">
+      <a name="facing" val="east"/>
+      <a name="label" val="Direccion"/>
+      <a name="labelloc" val="east"/>
+      <a name="width" val="3"/>
+      <loc x="100" y="150"/>
+    </comp>
+    <comp lib="0" name="Pin">
+      <a name="facing" val="east"/>
+      <a name="label" val="WE"/>
+      <a name="labelloc" val="east"/>
+      <a name="width" val="1"/>
+      <loc x="100" y="200"/>
+    </comp>
+    <comp lib="0" name="Pin">
+      <a name="facing" val="east"/>
+      <a name="label" val="CLK"/>
+      <a name="labelloc" val="east"/>
+      <a name="width" val="1"/>
+      <loc x="100" y="250"/>
+    </comp>
+    <comp lib="0" name="Pin">
+      <a name="facing" val="west"/>
+      <a name="label" val="Datos Salida"/>
+      <a name="labelloc" val="west"/>
+      <a name="width" val="8"/>
+      <loc x="500" y="100"/>
+    </comp>
+    <!-- Aquí es donde el usuario podrá insertar el módulo RAM construido desde celdas -->
+  </circuit>
+</project>
